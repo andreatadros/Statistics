@@ -19,6 +19,7 @@ live in the browser.
 | 5 | CDF of a normal density by numerical integration, Riemann vs Lebesgue integral | [hw5](https://andreatadros.github.io/Statistics/hw5/) |
 | 6 | Contingency tables, conditional and marginal frequencies, χ² test of independence, association vs causality | [hw6](https://andreatadros.github.io/Statistics/hw6/) |
 | 7 | Modes of convergence (a.s., in probability, L², in distribution), LLN and CLT, why √n, Bayes’ theorem, prior/likelihood/posterior | [hw7](https://andreatadros.github.io/Statistics/hw7/) |
+| 8 | Correlation, least-squares regression (normal equations), the two regression lines and r as their geometric mean, independence ⇒ uncorrelation | [hw8](https://andreatadros.github.io/Statistics/hw8/) |
 
 ## Repository structure
 
